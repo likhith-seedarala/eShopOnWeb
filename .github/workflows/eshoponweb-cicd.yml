@@ -75,7 +75,10 @@ jobs:
     - name: Azure Login
       uses: azure/login@v2
       with:
-        creds: ${{ secrets.AZURE_CREDENTIALS }}
+        Client-id: ${{secrets.AZUREAPPSERVICE_CLIENTID_502d9825-580f-4391-a62c-68c3c5dd545c }}
+        Tenant-id: ${{secrets.AZUREAPPSERVICE_TENANTID_f7e62de1-8130-4847-a7ed-1eecab6d25af}}
+        Subscription-id: ${{secrets.AZUREAPPSERVICE_SUBCRIPTIONID_756b730f-461a-4a68-b257-fa3d03b47090}}      
+          
            
     # Deploy Azure WebApp using Bicep file
     - name: deploy
